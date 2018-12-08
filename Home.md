@@ -1,1 +1,1 @@
-Welcome to the RandomMapTricks wiki!
+Welcome to the RandomMapTricks wiki! asdfasdf
