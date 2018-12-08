@@ -1,1 +1,1 @@
-Provided by the Random Map Discord 
+Provided by the [Random Map Discord](https://discord.gg/4Ue74DC)
